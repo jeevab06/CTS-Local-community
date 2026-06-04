@@ -1,0 +1,138 @@
+<!-- Exercise 3: Welcome Message with Styling and ID/Class -->
+<!-- Module: Module 1 - HTML5 -->
+<!-- Description: Styled registration demo using ID selectors, inline styling, and class usage. -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Exercise 3 - Registration Demo</title>
+  <link rel="stylesheet" href="../CSS3/Exercise1.css">
+  <style>
+    #welcomeBanner {
+      background: rgba(247, 184, 1, 0.18);
+      color: inherit;
+      padding: 0.65rem 0.85rem;
+    }
+
+    .highlight {
+      background: rgba(247, 184, 1, 0.16);
+      padding: 0.45rem 0.7rem;
+      border-radius: 0.75rem;
+    }
+  </style>
+</head>
+<body class="exercise-page">
+  <nav class="portal-nav">
+    <a class="brand-mark" href="index.html">Community Pulse</a>
+    <div class="nav-links">
+      <a href="index.html#events">Events</a>
+      <a href="index.html#register">Register</a>
+      <a href="Exercise4.html">Next</a>
+    </div>
+  </nav>
+
+  <main class="exercise-shell registration-page">
+    <section class="registration-hero">
+      <div class="registration-copy">
+        <span class="section-kicker">Smart registration</span>
+        <h1>Design your weekend pass in one smooth flow.</h1>
+        <div id="welcomeBanner">
+          Welcome to the <span style="color: #f25f4c; font-weight: bold;">Local Community Event Portal</span>.
+        </div>
+        <p class="highlight">Pick an event, reserve seats, and add visit notes with a polished pass-style signup experience.</p>
+        <div class="event-choice-row" aria-label="Popular event options">
+          <span>Music Night</span>
+          <span>Food Market</span>
+          <span>Clean-Up Sprint</span>
+        </div>
+      </div>
+
+      <aside class="ticket-preview" aria-label="Sample event ticket">
+        <span>Live pass preview</span>
+        <strong>Riverfront Music Night</strong>
+        <small>Saturday | 6:30 PM | Riverfront Plaza</small>
+        <div class="ticket-details">
+          <span>Gate A</span>
+          <span>2 seats</span>
+          <span>Free entry</span>
+        </div>
+        <div class="ticket-code">CP-2026-42</div>
+      </aside>
+    </section>
+
+    <section class="registration-studio">
+      <aside class="event-poster" aria-label="Selected event preview">
+        <span class="card-kicker">Selected event</span>
+        <h2>Riverfront Music Night</h2>
+        <p>Live local bands, food stalls, art booths, and an open plaza evening for the whole neighborhood.</p>
+        <div class="poster-meta">
+          <span>42 seats left</span>
+          <span>Free entry</span>
+          <span>Family friendly</span>
+        </div>
+      </aside>
+
+      <div class="registration-form-card">
+        <div class="section-heading">
+          <span class="section-kicker">Event signup</span>
+          <h2>Build Your Pass</h2>
+          <p>Complete the essentials and your community pass is ready to go.</p>
+        </div>
+        <div class="registration-steps" aria-label="Registration progress">
+          <span>1 Details</span>
+          <span>2 Event</span>
+          <span>3 Confirm</span>
+        </div>
+        <form id="registrationForm">
+        <div class="form-grid">
+          <div class="form-field">
+            <label for="name">Full Name</label>
+            <input id="name" name="name" type="text" placeholder="Aarav Sharma">
+          </div>
+          <div class="form-field">
+            <label for="email">Email Address</label>
+            <input id="email" name="email" type="email" placeholder="you@example.com">
+          </div>
+          <div class="form-field">
+            <label for="event">Choose Event</label>
+            <select id="event" name="event">
+              <option>Community Clean-Up Day</option>
+              <option>Local Music Night</option>
+              <option>Farmers Market Meetup</option>
+              <option>Skill Workshop</option>
+            </select>
+          </div>
+          <div class="form-field">
+            <label for="seats">Seats</label>
+            <input id="seats" name="seats" type="number" min="1" max="5" value="1">
+          </div>
+          <div class="form-field">
+            <label for="arrival">Arrival Window</label>
+            <select id="arrival" name="arrival">
+              <option>Early entry</option>
+              <option>Main entry</option>
+              <option>Late arrival</option>
+            </select>
+          </div>
+          <div class="form-field">
+            <label for="passType">Pass Type</label>
+            <select id="passType" name="passType">
+              <option>Digital pass</option>
+              <option>Printed at venue</option>
+            </select>
+          </div>
+          <div class="form-field full-field">
+            <label for="notes">Notes</label>
+            <textarea id="notes" name="notes" placeholder="Any accessibility needs or questions?"></textarea>
+          </div>
+        </div>
+        <button class="solid-button form-button" type="button">Create Community Pass</button>
+      </form>
+      </div>
+    </section>
+  </main>
+
+  <script src="../JavaScript/Exercise3.js"></script>
+</body>
+</html>

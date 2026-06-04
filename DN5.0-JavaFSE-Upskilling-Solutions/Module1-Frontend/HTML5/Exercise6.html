@@ -1,0 +1,51 @@
+<!-- Exercise 6: Event Feedback with Event Handling -->
+<!-- Module: Module 1 - HTML5 -->
+<!-- Description: Demonstrates blur, change, click, double-click, and keyup events. -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Exercise 6 - Event Handling</title>
+  <style>
+    body { font-family: Arial, sans-serif; }
+    img { width: 180px; cursor: zoom-in; transition: transform 0.2s ease; }
+    .large { transform: scale(1.3); }
+  </style>
+  <script>
+    function validatePhone(input) {
+      const status = document.getElementById('phoneStatus');
+      status.textContent = /^\d{10}$/.test(input.value) ? 'Phone looks valid' : 'Enter a 10-digit phone number';
+    }
+    function showFee(select) {
+      const fees = { Workshop: '$15', Festival: '$25', Volunteering: '$0' };
+      document.getElementById('fee').textContent = 'Fee: ' + (fees[select.value] || 'N/A');
+    }
+    function confirmSubmit() {
+      document.getElementById('submitStatus').textContent = 'Feedback submitted successfully';
+    }
+    function toggleImageSize(image) {
+      image.classList.toggle('large');
+    }
+    function countCharacters(textarea) {
+      document.getElementById('charCount').textContent = textarea.value.length + ' characters';
+    }
+  </script>
+</head>
+<body>
+  <label>Phone <input id="phone" type="tel" onblur="validatePhone(this)"></label>
+  <div id="phoneStatus"></div>
+  <select onchange="showFee(this)">
+    <option value="">Choose event type</option>
+    <option>Workshop</option>
+    <option>Festival</option>
+    <option>Volunteering</option>
+  </select>
+  <div id="fee"></div>
+  <img src="https://via.placeholder.com/180x120?text=Event" alt="Community event" ondblclick="toggleImageSize(this)">
+  <textarea onkeyup="countCharacters(this)"></textarea>
+  <div id="charCount"></div>
+  <button onclick="confirmSubmit()">Submit Feedback</button>
+  <div id="submitStatus"></div>
+</body>
+</html>

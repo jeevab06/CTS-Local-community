@@ -1,0 +1,239 @@
+<!-- Exercise 0: Master HTML5 Portal -->
+<!-- Module: Module 1 - HTML5 -->
+<!-- Description: Creative landing page linking all frontend exercise assets for the Local Community Event Portal. -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Local Community Event Portal</title>
+  <link rel="stylesheet" href="../CSS3/Exercise1.css">
+  <link rel="stylesheet" href="../CSS3/Exercise2.css">
+  <link rel="stylesheet" href="../CSS3/Exercise3.css">
+  <link rel="stylesheet" href="../CSS3/Exercise4.css">
+  <link rel="stylesheet" href="../CSS3/Exercise5.css">
+  <link rel="stylesheet" href="../CSS3/Exercise6.css">
+  <link rel="stylesheet" href="../CSS3/Exercise7.css">
+  <link rel="stylesheet" href="../CSS3/Exercise8.css">
+  <link rel="stylesheet" href="../CSS3/Exercise9.css">
+  <link rel="stylesheet" href="../CSS3/Exercise10.css">
+  <link rel="stylesheet" href="../CSS3/Exercise11.css">
+</head>
+<body class="index-page">
+  <nav class="portal-nav" aria-label="Portal navigation">
+    <a class="brand-mark" href="#welcome">Community Pulse</a>
+    <div class="nav-links">
+      <a href="#events">Events</a>
+      <a href="#gallery">Gallery</a>
+      <a href="#register">Register</a>
+      <a href="#launchpad">Exercises</a>
+      <a href="help.html">Help</a>
+    </div>
+  </nav>
+
+  <main>
+    <section id="welcome" class="hero-panel">
+      <div class="hero-copy">
+        <span class="hero-kicker">Local Community Event Portal</span>
+        <h1 id="mainHeader" class="hero-title">Your city, tuned into one bright weekend dashboard.</h1>
+        <div id="welcomeBanner" class="highlight">
+          Live now: workshops, volunteering drives, concerts, markets, and neighborhood meetups.
+        </div>
+        <p class="hero-lead">
+          Explore a creative HTML5 showcase for local events, built as the master entry point for the frontend exercises.
+          Every section links back to the practical demos while still feeling like a real community portal.
+        </p>
+        <div class="hero-actions">
+          <a class="solid-button" href="#events">Explore Events</a>
+          <a class="ghost-button" href="#launchpad">Open Exercise Hub</a>
+        </div>
+      </div>
+
+      <aside class="hero-stage" aria-label="Community event preview">
+        <div class="stage-card stage-main">
+          <span>Tonight</span>
+          <strong>Open-Air Music Night</strong>
+          <small>6:30 PM at Riverfront Plaza</small>
+        </div>
+        <div class="stage-card stage-top">
+          <span>Seats</span>
+          <strong>42</strong>
+          <small>available</small>
+        </div>
+        <div class="stage-card stage-bottom">
+          <span>Next</span>
+          <strong>Food Street Walk</strong>
+          <small>Saturday morning</small>
+        </div>
+      </aside>
+    </section>
+
+    <section class="pulse-strip" aria-label="Portal highlights">
+      <article>
+        <strong>10</strong>
+        <span>HTML demos</span>
+      </article>
+      <article>
+        <strong>11</strong>
+        <span>CSS exercises</span>
+      </article>
+      <article>
+        <strong>14</strong>
+        <span>JavaScript labs</span>
+      </article>
+      <article>
+        <strong>19</strong>
+        <span>Bootstrap pages</span>
+      </article>
+    </section>
+
+    <section id="events">
+      <div class="section-heading">
+        <span class="section-kicker">Featured events</span>
+        <h2>Pick Your Community Moment</h2>
+        <p>Cards use distinct visual moods so each event feels memorable and easy to scan.</p>
+      </div>
+      <div class="featured-grid">
+        <article class="eventCard event-cleanup">
+          <span class="card-kicker">Volunteer</span>
+          <h3>Lakefront Clean-Up Sprint</h3>
+          <p>Teams gather at sunrise for a two-hour clean-up with supplies, music, and breakfast stalls.</p>
+          <a href="Exercise3.html">Register demo</a>
+        </article>
+        <article class="eventCard event-music">
+          <span class="card-kicker">Culture</span>
+          <h3>Indie Music Courtyard</h3>
+          <p>Local bands, pop-up art booths, and a mellow evening crowd under warm courtyard lights.</p>
+          <a href="Exercise5.html">Gallery demo</a>
+        </article>
+        <article class="eventCard event-market">
+          <span class="card-kicker">Market</span>
+          <h3>Farmers Market Meetup</h3>
+          <p>Fresh produce, home bakers, handmade goods, and a walking route for first-time visitors.</p>
+          <a href="Exercise7.html">Storage demo</a>
+        </article>
+      </div>
+    </section>
+
+    <section id="gallery">
+      <div class="section-heading">
+        <span class="section-kicker">Visual board</span>
+        <h2>A More Alive Event Gallery</h2>
+        <p>Image-led tiles make the portal feel like a civic noticeboard with motion, people, and atmosphere.</p>
+      </div>
+      <div class="gallery-grid">
+        <article class="gallery-tile gallery-one">
+          <span class="card-kicker">Workshops</span>
+          <h3>Skill circles and maker tables</h3>
+        </article>
+        <article class="gallery-tile gallery-two">
+          <span class="card-kicker">Volunteers</span>
+          <h3>Teams that get things moving</h3>
+        </article>
+        <article class="gallery-tile gallery-three">
+          <span class="card-kicker">Evenings</span>
+          <h3>Music, food, and open plazas</h3>
+        </article>
+      </div>
+    </section>
+
+    <section id="register" class="register-panel">
+      <div class="register-intro">
+        <span class="section-kicker">Registration</span>
+        <h2>Reserve Your Community Pass</h2>
+        <p>Choose your event, share your details, and preview a clean event pass before joining the weekend lineup.</p>
+        <div class="register-benefits" aria-label="Registration benefits">
+          <span>Instant preview</span>
+          <span>Flexible event choice</span>
+          <span>Guest notes saved</span>
+        </div>
+        <aside class="register-pass" aria-label="Registration pass preview">
+          <span>Weekend Pass</span>
+          <strong>Community Pulse</strong>
+          <small>Valid for workshops, music, market, and volunteer events</small>
+          <div class="pass-meta">
+            <span>2026</span>
+            <span>City access</span>
+          </div>
+        </aside>
+      </div>
+      <form id="registrationForm">
+        <div class="form-grid">
+          <div class="form-field">
+            <label for="name">Name</label>
+            <input id="name" name="name" type="text" placeholder="Your name">
+          </div>
+          <div class="form-field">
+            <label for="email">Email</label>
+            <input id="email" name="email" type="email" placeholder="you@example.com">
+          </div>
+          <div class="form-field">
+            <label for="eventType">Event Type</label>
+            <select id="eventType" name="eventType">
+              <option>Choose an event</option>
+              <option>Workshop</option>
+              <option>Music Night</option>
+              <option>Volunteer Drive</option>
+              <option>Food Market</option>
+            </select>
+          </div>
+          <div class="form-field">
+            <label for="partySize">Guests</label>
+            <input id="partySize" name="partySize" type="number" min="1" max="6" value="1">
+          </div>
+          <div class="form-field">
+            <label for="message">Message</label>
+            <textarea id="message" name="message" placeholder="Tell us what you want to join"></textarea>
+          </div>
+        </div>
+        <button class="solid-button form-button" type="button">Preview Registration</button>
+      </form>
+    </section>
+
+    <section id="launchpad">
+      <div class="section-heading">
+        <span class="section-kicker">Exercise launchpad</span>
+        <h2>Jump Into the Frontend Labs</h2>
+        <p>Use these shortcuts to open the individual HTML exercises without hunting through folders.</p>
+      </div>
+      <div class="launch-grid">
+        <a class="launch-card launch-html" href="Exercise1.html">
+          <span class="launch-art"></span>
+          <strong>HTML5 Exercises</strong>
+          <small>Open semantic pages, forms, media, storage, and geolocation demos.</small>
+        </a>
+        <a class="launch-card launch-css" href="Exercise2.html">
+          <span class="launch-art"></span>
+          <strong>CSS3 Exercises</strong>
+          <small>View selectors, layouts, box model, responsive rules, and styling practice.</small>
+        </a>
+        <a class="launch-card launch-js" href="Exercise7.html">
+          <span class="launch-art"></span>
+          <strong>JavaScript Labs</strong>
+          <small>Open event handling, validation, storage, fetch, and DOM practice files.</small>
+        </a>
+        <a class="launch-card launch-bootstrap" href="../Bootstrap5/Exercise1.html">
+          <span class="launch-art"></span>
+          <strong>Bootstrap 5 Pages</strong>
+          <small>Launch responsive Bootstrap components, grids, utilities, and layouts.</small>
+        </a>
+      </div>
+    </section>
+  </main>
+
+  <script src="../JavaScript/Exercise1.js"></script>
+  <script src="../JavaScript/Exercise2.js"></script>
+  <script src="../JavaScript/Exercise3.js"></script>
+  <script src="../JavaScript/Exercise4.js"></script>
+  <script src="../JavaScript/Exercise5.js"></script>
+  <script src="../JavaScript/Exercise6.js"></script>
+  <script src="../JavaScript/Exercise7.js"></script>
+  <script src="../JavaScript/Exercise8.js"></script>
+  <script src="../JavaScript/Exercise9.js"></script>
+  <script src="../JavaScript/Exercise10.js"></script>
+  <script src="../JavaScript/Exercise11.js"></script>
+  <script src="../JavaScript/Exercise12.js"></script>
+  <script src="../JavaScript/Exercise13.js"></script>
+  <script src="../JavaScript/Exercise14.js"></script>
+</body>
+</html>

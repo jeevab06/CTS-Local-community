@@ -1,0 +1,344 @@
+/* Exercise 7: Local Storage Demo */
+/* Module: Module 1 - CSS3 */
+/* Description: Creative browser storage page for saving community event preferences. */
+
+:root {
+  --ink: #152238;
+  --muted: #607086;
+  --paper: rgba(255, 255, 255, 0.86);
+  --line: rgba(21, 34, 56, 0.12);
+  --teal: #00a896;
+  --blue: #246eb9;
+  --coral: #f25f4c;
+  --gold: #f7b801;
+  --violet: #6a4c93;
+  --shadow: 0 24px 55px rgba(21, 34, 56, 0.14);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  color: var(--ink);
+  font-family: "Trebuchet MS", "Segoe UI", sans-serif;
+  background:
+    radial-gradient(circle at 18% 12%, rgba(0, 168, 150, 0.2), transparent 28%),
+    radial-gradient(circle at 84% 10%, rgba(106, 76, 147, 0.18), transparent 30%),
+    linear-gradient(180deg, #f4fbff 0%, #fff8ee 58%, #f8fbff 100%);
+}
+
+body::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  background-image:
+    linear-gradient(rgba(21, 34, 56, 0.055) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(21, 34, 56, 0.055) 1px, transparent 1px);
+  background-size: 42px 42px;
+  mask-image: linear-gradient(180deg, #000, transparent 76%);
+}
+
+.storage-nav,
+.storage-page {
+  position: relative;
+  width: min(1160px, calc(100% - 2rem));
+  margin-inline: auto;
+}
+
+.storage-nav {
+  z-index: 10;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  margin-top: 0.85rem;
+  padding: 0.7rem;
+  border: 1px solid rgba(255, 255, 255, 0.78);
+  border-radius: 1.1rem;
+  background: rgba(255, 255, 255, 0.76);
+  box-shadow: var(--shadow);
+  backdrop-filter: blur(18px);
+}
+
+.storage-nav div {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.35rem;
+  justify-content: flex-end;
+}
+
+.storage-nav a {
+  padding: 0.65rem 0.85rem;
+  border-radius: 0.75rem;
+  color: var(--muted);
+  font-weight: 800;
+  text-decoration: none;
+}
+
+.storage-nav a:hover,
+.storage-nav a:focus-visible {
+  background: rgba(36, 110, 185, 0.1);
+  color: var(--blue);
+}
+
+.storage-brand {
+  background: var(--ink);
+  color: #fff !important;
+}
+
+.storage-page {
+  display: grid;
+  gap: 1rem;
+  padding: 1.15rem 0 2.5rem;
+}
+
+.storage-hero,
+.storage-console,
+.storage-events {
+  border: 1px solid rgba(255, 255, 255, 0.75);
+  border-radius: 1.2rem;
+  background: var(--paper);
+  box-shadow: var(--shadow);
+  backdrop-filter: blur(18px);
+}
+
+.storage-hero {
+  min-height: 460px;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(280px, 0.52fr);
+  align-items: center;
+  gap: 1rem;
+  overflow: hidden;
+  padding: clamp(1rem, 3vw, 2rem);
+  background:
+    linear-gradient(135deg, rgba(21, 34, 56, 0.92), rgba(0, 168, 150, 0.7)),
+    url("https://images.unsplash.com/photo-1556761175-b413da4baf72?auto=format&fit=crop&w=1800&q=80");
+  background-position: center;
+  background-size: cover;
+  color: #fff;
+}
+
+.eyebrow {
+  display: inline-flex;
+  width: fit-content;
+  padding: 0.35rem 0.7rem;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.18);
+  color: #fff;
+  font-size: 0.86rem;
+  font-weight: 800;
+}
+
+.storage-hero h1 {
+  max-width: 12ch;
+  margin: 0.85rem 0 0.7rem;
+  font-size: clamp(3rem, 7vw, 6.2rem);
+  line-height: 0.94;
+}
+
+.storage-hero p {
+  max-width: 62ch;
+  color: rgba(255, 255, 255, 0.88);
+  font-size: 1.05rem;
+  line-height: 1.7;
+}
+
+.memory-card {
+  display: grid;
+  gap: 0.6rem;
+  min-height: 280px;
+  align-content: end;
+  padding: 1rem;
+  border: 1px solid rgba(255, 255, 255, 0.36);
+  border-radius: 1.1rem;
+  background:
+    radial-gradient(circle at 84% 12%, rgba(247, 184, 1, 0.48), transparent 26%),
+    linear-gradient(180deg, rgba(255, 255, 255, 0.18), rgba(255, 255, 255, 0.08));
+  box-shadow: 0 24px 50px rgba(0, 0, 0, 0.18);
+  backdrop-filter: blur(16px);
+}
+
+.memory-card span,
+.memory-card small {
+  color: rgba(255, 255, 255, 0.82);
+}
+
+.memory-card strong {
+  font-size: clamp(1.6rem, 3vw, 2.5rem);
+  line-height: 1;
+}
+
+.storage-console {
+  display: grid;
+  grid-template-columns: minmax(260px, 0.8fr) minmax(0, 1.2fr);
+  gap: 1rem;
+  padding: 1rem;
+}
+
+.saved-shelf,
+.storage-form {
+  border: 1px solid var(--line);
+  border-radius: 1rem;
+  background: #fff;
+  box-shadow: 0 18px 38px rgba(21, 34, 56, 0.1);
+}
+
+.saved-shelf {
+  display: flex;
+  flex-direction: column;
+  gap: 0.9rem;
+  padding: 1rem;
+}
+
+.saved-shelf .eyebrow {
+  background: rgba(0, 168, 150, 0.12);
+  color: var(--teal);
+}
+
+.saved-shelf h2 {
+  margin: 0;
+  color: var(--blue);
+  font-size: clamp(1.8rem, 3vw, 2.8rem);
+  line-height: 1;
+}
+
+.pass-card {
+  min-height: 260px;
+  display: grid;
+  align-content: end;
+  gap: 0.5rem;
+  padding: 1rem;
+  border-radius: 1rem;
+  background:
+    linear-gradient(180deg, transparent 8%, rgba(21, 34, 56, 0.82)),
+    url("https://images.unsplash.com/photo-1501281668745-f7f57925c3b4?auto=format&fit=crop&w=900&q=80");
+  background-position: center;
+  background-size: cover;
+  color: #fff;
+}
+
+.pass-card strong {
+  font-size: clamp(1.6rem, 3vw, 2.4rem);
+  line-height: 1;
+}
+
+.pass-card small {
+  color: rgba(255, 255, 255, 0.86);
+}
+
+.storage-form {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.9rem;
+  padding: 1rem;
+}
+
+.field {
+  display: grid;
+  gap: 0.4rem;
+}
+
+.field label {
+  color: var(--ink);
+  font-weight: 800;
+}
+
+.field input,
+.field select,
+.field textarea {
+  width: 100%;
+  min-height: 46px;
+  padding: 0.8rem 0.9rem;
+  border: 1px solid var(--line);
+  border-radius: 0.85rem;
+  background: rgba(255, 255, 255, 0.95);
+  color: var(--ink);
+  font: inherit;
+  outline: none;
+}
+
+.field input:focus,
+.field select:focus,
+.field textarea:focus {
+  border-color: rgba(0, 168, 150, 0.8);
+  box-shadow: 0 0 0 4px rgba(0, 168, 150, 0.12);
+}
+
+.field textarea {
+  min-height: 140px;
+  resize: vertical;
+}
+
+.full-field,
+#registrationStatus {
+  grid-column: 1 / -1;
+}
+
+button {
+  min-height: 46px;
+  padding: 0.8rem 1rem;
+  border: 0;
+  border-radius: 0.85rem;
+  background: linear-gradient(135deg, var(--gold), var(--coral));
+  color: var(--ink);
+  cursor: pointer;
+  font: inherit;
+  font-weight: 800;
+  box-shadow: 0 16px 35px rgba(242, 95, 76, 0.24);
+}
+
+#clearStorage {
+  background: linear-gradient(135deg, var(--blue), var(--violet));
+  color: #fff;
+}
+
+output {
+  min-height: 1.4rem;
+  color: var(--teal);
+  font-weight: 800;
+}
+
+.storage-events {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 0.9rem;
+  padding: 1rem;
+}
+
+.event-card {
+  min-height: 150px;
+  display: grid;
+  align-content: end;
+}
+
+@media (max-width: 900px) {
+  .storage-hero,
+  .storage-console,
+  .storage-form {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 560px) {
+  .storage-nav,
+  .storage-page {
+    width: min(100% - 1rem, 1160px);
+  }
+
+  .storage-nav {
+    align-items: stretch;
+    flex-direction: column;
+  }
+
+  .storage-nav div {
+    justify-content: flex-start;
+  }
+
+  .storage-hero h1 {
+    font-size: 2.7rem;
+  }
+}

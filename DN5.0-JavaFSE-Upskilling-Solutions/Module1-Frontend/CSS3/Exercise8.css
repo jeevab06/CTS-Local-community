@@ -1,0 +1,32 @@
+/* Exercise 8: Box Model & Layout Control */
+/* Module: Module 1 - CSS3 */
+/* Description: Demonstrates margins, borders, padding, outlines, and visibility states. */
+
+.eventCard {
+  border: 1px solid #c9d4e5;
+  padding: 1rem;
+  margin: 1rem 0;
+  border-radius: 1rem;
+  background: rgba(255, 255, 255, 0.88);
+  box-shadow: 0 12px 28px rgba(15, 23, 42, 0.08);
+}
+
+input, select, textarea {
+  outline: 2px solid transparent;
+  outline-offset: 2px;
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+  outline-color: #0f766e;
+  box-shadow: 0 0 0 4px rgba(15, 118, 110, 0.12);
+}
+
+.is-hidden {
+  visibility: hidden;
+}
+
+.is-removed {
+  display: none;
+}

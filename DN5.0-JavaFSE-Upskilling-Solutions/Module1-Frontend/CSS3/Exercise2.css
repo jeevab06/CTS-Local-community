@@ -1,0 +1,22 @@
+/* Exercise 2: CSS Syntax and Comments */
+/* Module: Module 1 - CSS3 */
+/* Description: Clean CSS syntax with descriptive comments for the community portal call-to-action. */
+
+/* CTA button styling */
+.cta-button {
+  appearance: none;
+  background: linear-gradient(135deg, #0f766e, #2563eb);
+  color: white;
+  border: none;
+  padding: 0.8rem 1.15rem;
+  border-radius: 999px;
+  cursor: pointer;
+  box-shadow: 0 12px 28px rgba(37, 99, 235, 0.22);
+  transition: transform 180ms ease, box-shadow 180ms ease;
+}
+
+.cta-button:hover,
+.cta-button:focus-visible {
+  transform: translateY(-2px);
+  box-shadow: 0 16px 34px rgba(37, 99, 235, 0.28);
+}

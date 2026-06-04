@@ -1,0 +1,47 @@
+/* Exercise 10: Responsive Web Design with Media Queries */
+/* Module: Module 1 - CSS3 */
+/* Description: Adds flexible layout rules and a mobile-friendly responsive breakpoint. */
+
+.portal-layout {
+  display: grid;
+  grid-template-columns: 1fr 2fr;
+  gap: 1rem;
+  width: 90vw;
+  max-width: 1180px;
+  margin-inline: auto;
+}
+
+.flex-row {
+  display: flex;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+
+@media (max-width: 768px) {
+  .portal-layout,
+  .flex-row,
+  .portal-nav {
+    grid-template-columns: 1fr;
+    flex-direction: column;
+  }
+
+  .portal-nav a {
+    display: block;
+    padding: 0.5rem 0;
+  }
+
+  img {
+    max-width: 100%;
+    height: auto;
+  }
+
+  body {
+    font-size: 0.95rem;
+  }
+}
+
+.portal-layout > * {
+  background: rgba(255, 255, 255, 0.85);
+  border-radius: 1rem;
+  box-shadow: 0 14px 30px rgba(15, 23, 42, 0.08);
+}

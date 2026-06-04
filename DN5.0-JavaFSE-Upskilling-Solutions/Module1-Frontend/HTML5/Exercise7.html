@@ -1,0 +1,76 @@
+<!-- Exercise 7: Local Storage Demo -->
+<!-- Module: Module 1 - HTML5 -->
+<!-- Description: Creative storage demo for saving event preferences and visit notes. -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Exercise 7 - Storage Demo</title>
+  <link rel="stylesheet" href="../CSS3/Exercise7.css">
+</head>
+<body>
+  <nav class="storage-nav">
+    <a class="storage-brand" href="index.html">Community Pulse</a>
+    <div>
+      <a href="index.html#events">Events</a>
+      <a href="Exercise5.html">Gallery</a>
+      <a href="Exercise8.html">Next</a>
+    </div>
+  </nav>
+
+  <main class="storage-page">
+    <section class="storage-hero">
+      <div>
+        <span class="eyebrow">Storage demo</span>
+        <h1>Your event choices, remembered beautifully.</h1>
+        <p>Save favorite event types, notes, and a selected community pass with browser localStorage.</p>
+      </div>
+      <aside class="memory-card">
+        <span>Saved preference</span>
+        <strong id="savedPreference">Nothing saved yet</strong>
+        <small>Choose an event type below and save it.</small>
+      </aside>
+    </section>
+
+    <section class="storage-console">
+      <aside class="saved-shelf">
+        <span class="eyebrow">Local memory</span>
+        <h2>Stored Event Pass</h2>
+        <div class="pass-card">
+          <span id="passType">Community Pass</span>
+          <strong id="passTitle">Pick an event</strong>
+          <small id="passNote">Your saved choice appears here after you press Save.</small>
+        </div>
+        <button id="clearStorage" type="button">Clear Storage</button>
+      </aside>
+
+      <form class="storage-form">
+        <div class="field">
+          <label for="eventType">Favorite Event Type</label>
+          <select id="eventType">
+            <option value="Music Night">Music Night</option>
+            <option value="Food Market">Food Market</option>
+            <option value="Volunteer Drive">Volunteer Drive</option>
+            <option value="Skill Workshop">Skill Workshop</option>
+          </select>
+        </div>
+        <div class="field">
+          <label for="visitorName">Visitor Name</label>
+          <input id="visitorName" type="text" placeholder="Your name">
+        </div>
+        <div class="field full-field">
+          <label for="note">Saved Note</label>
+          <textarea id="note" placeholder="Write a reminder before you leave"></textarea>
+        </div>
+        <button id="savePreference" type="button">Save Preference</button>
+        <output id="registrationStatus">Ready to save your community preferences.</output>
+      </form>
+    </section>
+
+    <section id="eventCards" class="storage-events" aria-label="Suggested events"></section>
+  </main>
+
+  <script src="../JavaScript/Exercise7.js"></script>
+</body>
+</html>

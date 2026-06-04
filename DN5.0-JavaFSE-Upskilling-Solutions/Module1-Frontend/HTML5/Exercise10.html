@@ -1,0 +1,24 @@
+<!-- Exercise 10: Debugging with Chrome DevTools -->
+<!-- Module: Module 1 - HTML5 -->
+<!-- Description: Provides inline guidance for Inspect Element, Console, and breakpoints while testing the portal. -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Exercise 10 - DevTools Debugging</title>
+  <script>
+    // Open Chrome DevTools with F12 or Ctrl+Shift+I, then inspect the welcome banner.
+    // Use the Console tab to check DOM values and log form submission data.
+    // Add a breakpoint in this function to step through the event confirmation flow.
+    function demoDebugging() {
+      console.log('Inspect this message in the Console tab.');
+      const message = document.getElementById('debugMessage');
+      message.textContent = 'Debugging walkthrough ready.';
+    }
+  </script>
+</head>
+<body onload="demoDebugging()">
+  <p id="debugMessage"></p>
+</body>
+</html>

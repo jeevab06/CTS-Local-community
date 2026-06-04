@@ -1,0 +1,39 @@
+<!-- Exercise 8: Saving User Preferences -->
+<!-- Module: Module 1 - HTML5 -->
+<!-- Description: Saves and restores the selected event type using localStorage and sessionStorage. -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Exercise 8 - Preferences</title>
+  <script>
+    function savePreference(select) {
+      localStorage.setItem('preferredEventType', select.value);
+      sessionStorage.setItem('lastSelectedEventType', select.value);
+    }
+    function restorePreference() {
+      const preferred = localStorage.getItem('preferredEventType');
+      if (preferred) {
+        document.getElementById('eventType').value = preferred;
+      }
+    }
+    function clearPreferences() {
+      localStorage.clear();
+      sessionStorage.clear();
+      document.getElementById('eventType').value = '';
+    }
+    window.addEventListener('DOMContentLoaded', restorePreference);
+  </script>
+</head>
+<body>
+  <label for="eventType">Preferred event type</label>
+  <select id="eventType" onchange="savePreference(this)">
+    <option value="">Select</option>
+    <option value="Workshop">Workshop</option>
+    <option value="Festival">Festival</option>
+    <option value="Volunteering">Volunteering</option>
+  </select>
+  <button type="button" onclick="clearPreferences()">Clear Preferences</button>
+</body>
+</html>

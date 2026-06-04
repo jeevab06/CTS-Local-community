@@ -1,0 +1,20 @@
+/* Exercise 4: Color & Background Styling */
+/* Module: Module 1 - CSS3 */
+/* Description: Demonstrates HEX, RGBA, background images, and gradients for section headers. */
+
+body {
+  color: #1d1d1d;
+  background-color: #f8fafc;
+  background-image: url('https://via.placeholder.com/1200x800?text=Community+Background');
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-attachment: fixed;
+}
+
+.section-header {
+  background: linear-gradient(90deg, rgba(15, 76, 129, 0.92), rgba(249, 115, 22, 0.92));
+  color: #ffffff;
+  padding: 0.75rem 1rem;
+  border-radius: 0.9rem;
+  box-shadow: 0 14px 30px rgba(15, 23, 42, 0.16);
+}

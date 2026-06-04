@@ -1,0 +1,17 @@
+/* Exercise 11: Debug and Test with Dev Tools */
+/* Module: Module 1 - CSS3 */
+/* Description: Provides intentionally inspectable styles for Chrome DevTools screen testing. */
+
+.devtools-note {
+  border: 2px dashed #6c757d;
+  padding: 1rem;
+  background: linear-gradient(180deg, #fff, #f3f7fb);
+  border-radius: 1rem;
+  box-shadow: 0 12px 24px rgba(15, 23, 42, 0.08);
+}
+
+@media (max-width: 768px) {
+  .devtools-note {
+    font-size: 0.9rem;
+  }
+}

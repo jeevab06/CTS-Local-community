@@ -1,0 +1,35 @@
+<!-- Exercise 9: Geolocation for Event Mapping -->
+<!-- Module: Module 1 - HTML5 -->
+<!-- Description: Uses geolocation to find nearby community events and handles errors. -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Exercise 9 - Geolocation</title>
+  <script>
+    function findNearbyEvents() {
+      const output = document.getElementById('location');
+      if (!navigator.geolocation) {
+        output.textContent = 'Geolocation is not supported in this browser.';
+        return;
+      }
+      navigator.geolocation.getCurrentPosition(
+        position => {
+          output.textContent = `Coordinates: ${position.coords.latitude}, ${position.coords.longitude}`;
+        },
+        error => {
+          if (error.code === error.PERMISSION_DENIED) output.textContent = 'Permission denied.';
+          else if (error.code === error.TIMEOUT) output.textContent = 'Location request timed out.';
+          else output.textContent = 'Unable to determine location.';
+        },
+        { enableHighAccuracy: true, timeout: 8000, maximumAge: 0 }
+      );
+    }
+  </script>
+</head>
+<body>
+  <button type="button" onclick="findNearbyEvents()">Find Nearby Events</button>
+  <p id="location"></p>
+</body>
+</html>
